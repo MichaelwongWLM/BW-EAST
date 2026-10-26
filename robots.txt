@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.bw-east.com/sitemap.xml
+Sitemap: https://bw-east-ingredients-review-v81-1026.michaelwongwlm.chatgpt.site/sitemap.xml
