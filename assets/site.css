@@ -76,3 +76,65 @@
  .home-ingredients .home-card{--ingredient-image-left:-4px}
  .home-ingredients .home-card:nth-child(1),.home-ingredients .home-card:nth-child(4){--ingredient-image-left:-16px}
 }
+
+/* Ingredient catalogue and enquiry links. */
+:root{--muted:#4d6259;--leaf:#43703a}
+.hero-home h1{font-size:clamp(32px,3.24vw,44px)}
+.hero-home .hero-copy p{max-width:430px}
+.hero-home .accent{color:#bd4b09}
+.btn.orange{background:#bd4909;border-color:#bd4909}
+.range-summary a,.form-foot a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.detail-grid>div,.detail-hero>div,.contact-grid>*,.form-grid>*{min-width:0}
+.spec-table td,.spec-table th{overflow-wrap:anywhere}
+.detail-copy .tag{margin-bottom:14px}
+.mobile-nav{overflow-y:auto;max-height:calc(100dvh - 66px)}
+@media(max-width:1100px){.hero-home h1{font-size:clamp(30px,3.65vw,39px)}}
+@media(max-width:800px){.hero-home h1{font-size:clamp(27px,4.3vw,35px)}.hero-home .hero-copy p{max-width:92%}}
+@media(max-width:540px){
+ .hero-home h1{font-size:clamp(24px,7.1vw,30px);max-width:100%}
+ .hero-home .hero-copy p{max-width:85%;font-size:13px}
+ .hero-home .hero-copy{padding-bottom:38px}
+ .home-card p,.range-summary p{font-size:12px}
+ .home-card h3{font-size:13px}
+ .cta-inner .actions{flex-wrap:wrap}
+ .btn,.mobile-bottom .btn{min-height:44px}
+}
+
+.catalogue-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+.catalogue-nav .category-nav{margin:0}
+.catalogue-nav .btn{white-space:nowrap}
+.sample-link{display:inline-flex;margin-top:16px;font-size:13px}
+.detail-copy .tag{margin:0 0 4px}
+.detail-copy table caption{padding-bottom:7px}
+.detail-copy .spec-table th,.detail-copy .spec-table td{padding:9px 10px}
+.detail-copy h1{overflow-wrap:anywhere}
+.detail-copy .actions{gap:10px}
+@media(max-width:540px){.detail-copy .btn{gap:8px;padding:10px 12px}.detail-copy .actions{gap:7px}.sample-link{padding:8px 0}.detail-hero{gap:15px}}
+
+/* Keep the product chooser inside its grid cell even with long option names. */
+.contact-grid > *, .inquiry-form .field, .inquiry-form .form-grid, .enquiry-options { min-width: 0; }
+.contact-grid { overflow-wrap: anywhere; align-items: start; }
+.contact-info dd a, .form-foot a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+.contact-info .note-box p { margin: 0; }
+.inquiry-form .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.inquiry-form select { text-overflow: ellipsis; }
+.inquiry-form textarea { min-height: 105px; display: block; }
+.inquiry-form .form-guide, .inquiry-form #message-hint { font-size: 13px; color: #41574d; }
+.inquiry-form #message-hint { margin: 0 0 7px; }
+.inquiry-form #product-note { margin: 7px 0 0; font-size: 13px; color: var(--green); font-weight: 600; }
+.inquiry-form #message-hint:empty, .inquiry-form #product-note:empty { margin: 0; }
+.enquiry-options { margin: 16px 0; border-block: 1px solid #cad8ca; }
+.enquiry-options summary { padding: 12px 0; font-size: 13px; font-weight: 700; cursor: pointer; }
+.enquiry-options .form-grid { padding-bottom: 18px; }
+.inquiry-form .form-foot { font-size: 12px; color: #41574d; }
+@media (max-width: 800px) {
+ .contact-grid { display: flex; flex-direction: column; gap: 26px; align-items: stretch; }
+ .contact-grid .inquiry-form { order: -1; }
+ .contact-grid .contact-info { margin: 0; }
+ .inquiry-form .field :is(input,select,textarea) { font-size: 16px; }
+}
+@media (max-width: 540px) {
+ .inquiry-form .form-grid { grid-template-columns: minmax(0, 1fr); gap: 13px; }
+ .inquiry-form .btn { width: 100%; min-height: 44px; }
+ .inquiry-form .field select { padding-inline: 7px; }
+}
